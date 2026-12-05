@@ -1,0 +1,4 @@
+numpy
+gymnasium[box2d]==0.29.1
+matplotlib
+pygame
